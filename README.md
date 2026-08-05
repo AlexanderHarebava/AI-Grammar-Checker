@@ -5,7 +5,7 @@
 
 Forget about typos, missing commas, and grammatical errors! AI Grammar Checker is a smart and lightweight AI-powered assistant. It instantly checks your text, correcting spelling and punctuation while preserving your style and meaning.
 
-## Key Feature — System Integration: 
+## Key Feature - System Integration: 
 
 1. Highlight any text in a messenger, notes app, browser, or email client.
 
