@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Grammar Checker</string>
+    <string name="action_check_grammar">Проверка грамматики</string>
+    <string name="demo_prefix">Привет</string>
+    <string name="demo_wrong">как дила</string>
+    <string name="demo_fixed">, как дела?</string>
+    <string name="btn_back">Назад</string>
+
+    <string name="title_proofreader">Корректор</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="input_placeholder">Вставьте или напишите текст…</string>
+    <string name="symbols_count">%d симв.</string>
+    <string name="cd_paste">Вставить</string>
+    <string name="cd_clear">Очистить</string>
+    <string name="btn_check">Проверить</string>
+    <string name="result_no_errors">Ошибок не найдено - текст чист.</string>
+    <string name="history_title">НЕДАВНИЕ ПРОВЕРКИ</string>
+    <string name="btn_clear_history">Очистить</string>
+    <string name="btn_copy">Копировать</string>
+    <string name="btn_share">Поделиться</string>
+    <string name="btn_retry">Повторить</string>
+
+    <string name="setup_title">Подключение ИИ</string>
+    <string name="setup_subtitle">Один раз вводим ключ - и корректор работает в любом приложении.</string>
+    <string name="step_1">Откройте Google AI Studio</string>
+    <string name="step_2">Нажмите Create API key и скопируйте его</string>
+    <string name="step_3">Вставьте ключ ниже</string>
+    <string name="label_api_key">API-ключ Google AI Studio</string>
+    <string name="placeholder_api_key">AIza…</string>
+    <string name="cd_show_key">Показать ключ</string>
+    <string name="error_key_format">Обычно ключ начинается с «AIza» - но сохранить можно любой.</string>
+    <string name="btn_save_key">Сохранить ключ</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="setup_footer">Ключ хранится только на устройстве (EncryptedSharedPreferences) и уходит напрямую в Google - без посредников.</string>
+
+
+    <string name="about_title">Об идее</string>
+    <string name="about_text">Ассистент по грамматике для Android. Выделите текст в любом приложении, нажмите «Проверка грамматики» в системном меню, и ИИ мгновенно исправит орфографию и пунктуацию.</string>
+    <string name="author_label">Автор:</string>
+
+
+    <string name="sheet_title">Проверка грамматики</string>
+    <string name="cd_close">Закрыть</string>
+    <string name="error_no_text">Не удалось получить выделенный текст.</string>
+    <string name="setup_required">Сначала добавьте API-ключ Google AI Studio - это займёт минуту.</string>
+    <string name="btn_setup_key">Настроить ключ</string>
+    <string name="result_no_errors_short">Ошибок не найдено ✓</string>
+    <string name="btn_replace">Заменить</string>
+    <string name="btn_open_app">Открыть в приложении</string>
+
+    <string name="error_invalid_key">Ключ не принят. Проверьте API-ключ в настройках.</string>
+    <string name="error_quota_exceeded">Лимит запросов исчерпан. Попробуйте чуть позже.</string>
+
+    <string name="error_invalid_api_key">Ключ не принят. Проверьте API-ключ в настройках.</string>
+    <string name="error_rate_limit">Лимит запросов исчерпан. Попробуйте чуть позже.</string>
+    <string name="error_timeout">Сервер не ответил вовремя. Повторите попытку.</string>
+    <string name="error_unknown_network">Неизвестная ошибка сети</string>
+
+    <string name="demo_tagline">Вы можете выделить текст в любом приложении и нажать «Проверка грамматики» в системном меню </string>
+    <string name="loader_label">Проверяем…</string>
+    <string name="mode_changes">Изменения</string>
+    <string name="mode_clean">Исправленный</string>
+    <string name="mode_original">Оригинал</string>
+
+
+    <string name="edit_label_upper_singular">ПРАВКА</string>
+    <string name="edit_label_upper_few">ПРАВКИ</string>
+    <string name="edit_label_upper_many">ПРАВОК</string>
+    <string name="edit_word_singular">правка</string>
+    <string name="edit_word_few">правки</string>
+    <string name="edit_word_many">правок</string>
+</resources>

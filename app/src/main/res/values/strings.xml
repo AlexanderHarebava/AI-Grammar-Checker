@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">AI Grammar Checker</string>
+    <string name="action_check_grammar">Grammar check</string>
+    <string name="demo_prefix">Hi</string>
+    <string name="demo_wrong">hows it going</string>
+    <string name="demo_fixed">, how\'s it going?</string>
+    <string name="btn_back">Back</string>
+
+    <string name="title_proofreader">Proofreader</string>
+    <string name="cd_settings">Settings</string>
+    <string name="input_placeholder">Paste or type your text…</string>
+    <string name="symbols_count">%d chars</string>
+    <string name="cd_paste">Paste</string>
+    <string name="cd_clear">Clear</string>
+    <string name="btn_check">Check</string>
+    <string name="result_no_errors">No errors found - the text is clean.</string>
+    <string name="history_title">RECENT CHECKS</string>
+    <string name="btn_clear_history">Clear</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_share">Share</string>
+
+
+    <string name="setup_title">AI Connection</string>
+    <string name="setup_subtitle">Enter the key once - and the proofreader works in any app.</string>
+    <string name="step_1">Open Google AI Studio</string>
+    <string name="step_2">Tap Create API key and copy it</string>
+    <string name="step_3">Paste the key below</string>
+    <string name="label_api_key">Google AI Studio API Key</string>
+    <string name="placeholder_api_key">AIza…</string>
+    <string name="cd_show_key">Show key</string>
+    <string name="error_key_format">Usually the key starts with «AIza» - but you can save any.</string>
+    <string name="btn_save_key">Save key</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="setup_footer">The key is stored only on the device (EncryptedSharedPreferences) and goes directly to Google - no intermediaries.</string>
+
+
+    <string name="about_title">About the app</string>
+    <string name="about_text">Android grammar assistant. Select text in any app, tap "Grammar check" from the system menu, and get instant fixes for spelling and punctuation powered by Google Gemini AI.</string>
+    <string name="author_label">Author:</string>
+    <string name="btn_retry">Retry</string>
+
+    <string name="sheet_title">Grammar Check</string>
+    <string name="cd_close">Close</string>
+    <string name="error_no_text">Couldn\'t get the selected text.</string>
+    <string name="setup_required">Please add a Google AI Studio API key first - it takes a minute.</string>
+    <string name="btn_setup_key">Setup key</string>
+    <string name="result_no_errors_short">No errors found ✓</string>
+    <string name="btn_replace">Replace</string>
+    <string name="btn_open_app">Open in app</string>
+
+    <string name="error_invalid_key">API key rejected. Please check your API key in settings.</string>
+    <string name="error_quota_exceeded">Request limit exceeded. Please try again later.</string>
+    <string name="error_timeout">Server did not respond in time. Please retry.</string>
+    <string name="error_unknown_network">Unknown network error</string>
+    <string name="error_invalid_api_key">Invalid key. Please check your API key in settings.</string>
+    <string name="error_rate_limit">Request limit exceeded. Please try again later.</string>
+
+
+    <string name="demo_tagline">You can select text in any app and tap "Grammar check" from the system menu</string>
+    <string name="loader_label">Checking…</string>
+    <string name="mode_changes">Changes</string>
+    <string name="mode_clean">Clean</string>
+    <string name="mode_original">Original</string>
+
+
+    <string name="edit_label_upper_singular">EDIT</string>
+    <string name="edit_label_upper_few">EDITS</string>
+    <string name="edit_label_upper_many">EDITS</string>
+    <string name="edit_word_singular">edit</string>
+    <string name="edit_word_few">edits</string>
+    <string name="edit_word_many">edits</string>
+</resources>
